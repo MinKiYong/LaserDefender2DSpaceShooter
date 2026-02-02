@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: f6552b625eeda7149a7374eed31605df
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Alien Nightmare
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 34543bb248441f542b647395a1aa8cb7, type: 3}
+  - {fileID: 12800000, guid: 203feccc8db81bc479ef7a4113b0736b, type: 3}
+  - {fileID: 12800000, guid: c0a43d5fed99b80498b672b2717cb30f, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

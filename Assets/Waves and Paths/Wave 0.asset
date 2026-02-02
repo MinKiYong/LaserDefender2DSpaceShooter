@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2865fb356abb0ba439c1cf563b072bfa, type: 3}
+  m_Name: Wave 0
+  m_EditorClassIdentifier: 
+  enemyPrefabs:
+  - {fileID: 1577759535445547697, guid: 6a0528a9eaa35964eb606d891ce8e0d5, type: 3}
+  - {fileID: 1577759535445547697, guid: 6a0528a9eaa35964eb606d891ce8e0d5, type: 3}
+  - {fileID: 1577759535445547697, guid: 6a0528a9eaa35964eb606d891ce8e0d5, type: 3}
+  pathPrefab: {fileID: 4796124646775184745, guid: de77bbd670b57b94cbc5b5e2b1dbc3e1, type: 3}
+  moveSpeed: 3
+  timeBetweenEnemySpawns: 2
+  spawnTimeVariance: 1
+  minimumSpawnTime: 0.2
